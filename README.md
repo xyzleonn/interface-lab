@@ -12,8 +12,6 @@
 
 Interface Lab brings a theme workbench, a design-token sandbox, and a component playground into one personal workspace. Tune the details, see changes in context, and keep useful experiments as presets. It is built for hands-on interface exploration and as an open-source frontend learning project.
 
-**Live preview:** [xyzleonn.github.io/interface-lab](https://xyzleonn.github.io/interface-lab/)
-
 ## A look inside
 
 QHD captures of the application in its dark appearance.
