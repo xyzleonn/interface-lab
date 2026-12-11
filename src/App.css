@@ -233,8 +233,8 @@ h1 span { background: linear-gradient(105deg,var(--color-accent-heading-start),v
 .dashboard-welcome .eyebrow { margin-bottom: 16px; }
 .dashboard-welcome h1 { position: relative; z-index: 1; font-size: var(--text-heading); }
 .dashboard-welcome h1 > .dashboard-headline-track { display: grid; color: var(--color-accent); }
-.dashboard-headline-track > span { grid-area: 1 / 1; display: block; visibility: hidden; opacity: 0; transform: translateY(.2em); transition: opacity 360ms ease,transform 360ms ease,visibility 0s linear 360ms; }
-.dashboard-headline-track > span.is-current { visibility: visible; opacity: 1; transform: translateY(0); transition-delay: 0s; }
+.dashboard-headline-track > span { grid-area: 1 / 1; display: block; visibility: hidden; opacity: 0; transform: translateY(.2em); transition: opacity 360ms ease,transform 360ms ease; }
+.dashboard-headline-track > span.is-current { visibility: visible; opacity: 1; transform: translateY(0); }
 .dashboard-welcome > div:first-child > p { max-width: 480px; margin: 16px 0 0; color: #92929f; font-size: var(--text-body); line-height: 1.7; }
 .welcome-orbit { position: relative; display: grid; place-items: center; width: 155px; height: 155px; margin-right: 5%; border: 1px solid rgb(169 151 245 / 11%); border-radius: 50%; opacity: .8; background: radial-gradient(circle, var(--color-accent-soft), transparent 65%); }
 .welcome-orbit::before,.welcome-orbit::after { position: absolute; inset: 15px; border: 1px solid rgb(169 151 245 / 12%); border-radius: 50%; content: ''; }
