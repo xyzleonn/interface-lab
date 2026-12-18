@@ -18,7 +18,8 @@
     "lint": "oxlint",
     "test": "node --experimental-strip-types --test tests/*.test.mjs",
     "test:e2e": "playwright test",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "check": "bash scripts/check.sh"
   },
   "dependencies": {
     "react": "^19.3.1",
