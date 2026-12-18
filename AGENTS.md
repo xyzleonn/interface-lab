@@ -26,6 +26,7 @@ Use Node.js 22.12.0 or later. This satisfies Vite 8 and the TypeScript stripping
 - `npm run dev` starts Vite.
 - `npm test` runs `tests/*.test.mjs` with Node's built-in test runner and TypeScript stripping.
 - `npm run test:e2e` runs Playwright browser tests in Chromium. Install its browser with `npx playwright install chromium`; set `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH` only when using an available system Chromium instead.
+- `npm run check` runs lint, unit tests and the production build.
 - `npm run lint` runs Oxlint.
 - `npm run build` runs TypeScript project checks, then creates `dist/` with Vite.
 - `npm run preview` serves the production build locally.

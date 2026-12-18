@@ -608,7 +608,7 @@ export function Select({ label = ${tsxLiteral(select.label)}, placeholder = ${ts
       <div className="il-export-select__menu" data-open={isExpanded} aria-hidden={!isExpanded}>
         <div className="il-export-select__menu-inner">
           <ul id={\`\${id}-listbox\`} className="il-export-select__options" role="listbox" aria-labelledby={\`\${id}-label\`}>
-            {uniqueOptions.length ? uniqueOptions.map((option, index) => <li key={\`\${option}-\${index}\`} id={\`\${id}-option-\${index}\`} className={index === activeOptionIndex && isExpanded ? 'is-active' : ''} role="option" aria-selected={option === currentValue} onPointerDown={(event) => event.preventDefault()} onMouseEnter={() => setActiveIndex(index)} onClick={() => chooseOption(option)}>{option}{option === currentValue && <span aria-hidden="true">✓</span>}</li>) : <li role="presentation">No options available</li>}
+            {uniqueOptions.length ? uniqueOptions.map((option, index) => <li key={\`\${option}-\${index}\`} id={\`\${id}-option-\${index}\`} className={index === activeOptionIndex && isExpanded ? 'is-active' : ''} role="option" aria-selected={option === currentValue} onPointerDown={(event) => event.preventDefault()} onPointerMove={() => setActiveIndex(index)} onClick={() => chooseOption(option)}>{option}{option === currentValue && <span aria-hidden="true">✓</span>}</li>) : <li role="presentation">No options available</li>}
           </ul>
         </div>
       </div>
