@@ -133,7 +133,7 @@ export function CustomSelect<T extends string>({ label, options, value, onChange
                 role="option"
                 aria-selected={option.value === value}
                 onPointerDown={(event) => event.preventDefault()}
-                onPointerMove={() => setActiveIndex(index)}
+                onPointerMove={(event) => { if (event.pointerType === 'mouse') setActiveIndex(index) }}
                 onClick={() => chooseOption(option)}
               >
                 <span>{option.label}</span>

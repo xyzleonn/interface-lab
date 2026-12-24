@@ -67,6 +67,7 @@ Use the sidebar to move between **Overview**, **Theme Studio**, **Design Tokens*
 ## Development and checks
 
 ```sh
+npm run check     # Run lint, tests, and build (installs deps if missing)
 npm test          # Node.js unit and regression tests
 npm run lint      # Oxlint
 npm run build     # TypeScript checks and production build in dist/
